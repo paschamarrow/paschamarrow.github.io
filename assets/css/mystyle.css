@@ -1,0 +1,79 @@
+
+/* ==================================
+   PASCHA MARROW - PERSONAL WEBSITE
+   Custom Stylesheet
+   ================================== */
+
+
+/* GENERAL PAGE STYLING */
+
+body {
+    background-color: #f8f7f4;
+    color: #242424;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+
+/* HEADINGS */
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 400;
+}
+
+h2 {
+    font-size: 1.75rem;
+    font-weight: 400;
+}
+
+h3 {
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+
+/* PARAGRAPHS */
+
+p {
+    margin-bottom: 1rem;
+}
+
+
+/* LINKS */
+
+a {
+    color: #242424;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #666666;
+}
+
+a:focus-visible {
+    outline: 2px solid #242424;
+    outline-offset: 4px;
+}
+
+
+/* IMAGES */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* INTERACTIVE CARD BORDERS */
+
+.card {
+    border: 1px solid #d8d5ce;
+    border-radius: 0;
+}
+
+.card:hover,
+.card:focus-within {
+    border-color: #ff69b4;
+}
