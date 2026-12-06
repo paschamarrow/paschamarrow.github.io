@@ -18,14 +18,54 @@
 <body>
 
     <!-- Header and navigation -->
-    <header>
+   
+<header>
+    <nav class="navbar navbar-expand-md" aria-label="Main navigation">
+        <div class="container">
 
-    </header>
+            <!-- Website name and homepage link -->
+<a class="navbar-brand" href="index.html" aria-current="page">
+    Pascha Marrow
+</a>
+
+            <!-- Mobile navigation button -->
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavigation"
+                aria-controls="mainNavigation"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation links -->
+            <div class="collapse navbar-collapse" id="mainNavigation">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="research.html">Research</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="portfolio.html">Portfolio</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
 
     <!-- Main page content -->
-    <main>
-        <h1>Pascha Marrow</h1>
-    </main>
+<main class="container py-5">
+    <h1 class="visually-hidden">Home</h1>
+</main>
 
     <!-- Footer -->
     <footer>
