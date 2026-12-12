@@ -61,11 +61,57 @@
     </header>
 
     <!-- Main page content -->
-    <main class="container py-5">
-      <h1 class="visually-hidden">Home</h1>
-    </main>
 
-    <!-- Footer -->
+<!-- Main page content -->
+<main class="container py-5">
+    <h1 class="visually-hidden">Home</h1>
+
+    <!-- Homepage visual navigation -->
+    <div class="row g-4">
+
+        <!-- About card - 9.5. Course resources
+- Bootstrap 5.3 — Grid system
+- Bootstrap 5.3 — Cards
+- Bootstrap 5.3 — Responsive images 
+- November 30 accessibility notes explicitly recommend providing two ways to navigate to the same destination. These homepage cards accomplish that for About, Research and Portfolio.
+-->
+        <div class="col-lg-4 col-md-6 col-sm-12">
+            <a class="card home-card" href="about.html">
+                <img src="assets/img/home-about.jpg"
+                    class="card-img-top img-fluid" alt="colour photograph displaying grease on cement floor with the edge of sofa in view">
+                <div class="card-body text-center">
+                    <h2 class="card-title">About</h2>
+                </div>
+            </a>
+        </div>
+
+        <!-- Research card -->
+        <div class="col-lg-4 col-md-6 col-sm-12">
+            <a class="card home-card" href="research.html">
+                <img src="assets/img/home-research.jpg"
+                    class="card-img-top img-fluid" alt="colour photograph displaying text and painted illustration on a black background">
+                <div class="card-body text-center">
+                    <h2 class="card-title">Research</h2>
+                </div>
+            </a>
+        </div>
+
+        <!-- Portfolio card -->
+        <div class="col-lg-4 col-md-6 col-sm-12">
+            <a class="card home-card" href="portfolio.html">
+                <img src="assets/img/home-portfolio.jpg"
+                    class="card-img-top img-fluid" alt="colour painting in black strokes with accents in pastel colours on a white background">
+                <div class="card-body text-center">
+                    <h2 class="card-title">Portfolio</h2>
+                </div>
+            </a>
+        </div>
+
+    </div>
+</main>
+
+
+  
    <!-- Footer -->
 <footer>
     <div class="container py-4">

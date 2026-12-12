@@ -1,93 +1,272 @@
-
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <title><title>Pascha Marrow | CV</title>
+    <title>Pascha Marrow | CV</title>
 
     <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
 
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="assets/css/mystyle.css">
-</head>
+    <link rel="stylesheet" href="assets/css/mystyle.css" />
+  </head>
 
-<body>
-
+  <body>
     <!-- Header and navigation -->
-   
-<header>
-    <nav class="navbar navbar-expand-md" aria-label="Main navigation">
+
+    <header>
+      <nav class="navbar navbar-expand-md" aria-label="Main navigation">
         <div class="container">
+          <!-- Website name and homepage link -->
+          <a class="navbar-brand" href="index.html"> Pascha Marrow </a>
 
-            <!-- Website name and homepage link -->
-            <a class="navbar-brand" href="index.html">
-                Pascha Marrow
-            </a>
+          <!-- Mobile navigation button -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavigation"
+            aria-controls="mainNavigation"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
 
-            <!-- Mobile navigation button -->
-            <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#mainNavigation"
-                aria-controls="mainNavigation"
-                aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+          <!-- Navigation links -->
+          <div class="collapse navbar-collapse" id="mainNavigation">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
 
-            <!-- Navigation links -->
-            <div class="collapse navbar-collapse" id="mainNavigation">
-                <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="research.html">Research</a>
+              </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="about.html">About</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="research.html">Research</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="portfolio.html">Portfolio</a>
-                    </li>
-
-                </ul>
-            </div>
-
+              <li class="nav-item">
+                <a class="nav-link" href="portfolio.html">Portfolio</a>
+              </li>
+            </ul>
+          </div>
         </div>
-    </nav>
-</header>
-
+      </nav>
+    </header>
 
     <!-- Main page content -->
-<main class="container py-5">
-    <h1>Curriculum Vitae</h1>
-</main>
+
+    <!--
+Bootstrap resources:
+Typography: https://getbootstrap.com/docs/5.3/content/typography/
+
+Additional HTML and CSS resources:
+Description lists: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dl
+CSS Grid: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout
+-->
+
+    <main class="container py-5">
+      <h1 class="mb-4">Selected Curriculum Vitae</h1>
+
+      <!-- Internal CV navigation -->
+      <nav class="d-flex flex-wrap gap-4 mb-5" aria-label="CV sections">
+        <a href="#education">Education</a>
+        <a href="#teaching">Teaching &amp; Research</a>
+        <a href="#professional">Professional Practice</a>
+        <a href="#community">Arts &amp; Cultural Engagement</a>
+        <a href="#exhibitions">Selected Exhibitions</a>
+        <a href="#publications">Publications &amp; Presentations</a>
+      </nav>
+
+      <!-- EDUCATION -->
+      <section id="education" class="cv-section">
+        <h2 class="mb-4">Education</h2>
+
+        <dl class="cv-list">
+          <dt>2025–Present</dt>
+          <dd>
+            <strong>Graduate Certificate In Information Architecture</strong>
+            <br />
+            McGill University
+          </dd>
+
+          <dt>2023</dt>
+          <dd>
+            <strong>Full-Stack Development</strong>
+            <br />
+            Concordia University
+          </dd>
+
+          <dt>2018</dt>
+          <dd>
+            <strong>Master of Fine Arts, Photography</strong>
+            <br />
+            Concordia University
+          </dd>
+
+          <dt>2010</dt>
+          <dd>
+            <strong>Bachelor of Fine Arts, Intermedia</strong>
+            <br />
+            Concordia University
+          </dd>
+
+          <dt>2010</dt>
+          <dd>
+            <strong>Bachelor of Arts, Communication Studies</strong>
+            <br />
+            Concordia University
+          </dd>
+        </dl>
+      </section>
+
+      <!-- TEACHING AND RESEARCH -->
+      <section id="teaching" class="cv-section">
+        <h2 class="mb-4">Teaching &amp; Research</h2>
+
+        <dl class="cv-list">
+          <dt>2019–2021</dt>
+          <dd>
+            <strong>Teaching Artist in Residence</strong>
+            <br />
+            Photography Program, Concordia University
+          </dd>
+
+          <dt>2018–2019</dt>
+          <dd>
+            <strong>Post Image Lab Coordinator</strong>
+            <br />
+            Concordia University
+          </dd>
+
+          <dt>2014–2017</dt>
+          <dd>
+            <strong>Graduate Student Teacher &amp; Teaching Assistant</strong>
+            <br />
+            Concordia University
+          </dd>
+        </dl>
+      </section>
+
+      <!-- PROFESSIONAL PRACTICE -->
+      <section id="professional" class="cv-section">
+        <h2 class="mb-4">Professional Practice</h2>
+
+        <dl class="cv-list">
+          <dt>2023–2026</dt>
+          <dd>
+            <strong>Solution Analyst</strong>
+            <br />
+            Deloitte Canada
+            <br />
+            Learning design, information design and organizational
+            transformation
+          </dd>
+
+          <dt>2016–2017</dt>
+          <dd>
+            <strong>Social Media Assistant</strong>
+            <br />
+            Office of the Dean, Faculty of Fine Arts, Concordia University
+          </dd>
+
+          <dt>2015–2016</dt>
+          <dd>
+            <strong>Equipment Depot Technician</strong>
+            <br />
+            Intermedia Program, Concordia University
+          </dd>
+        </dl>
+      </section>
+
+      <!-- ARTS AND CULTURAL ENGAGEMENT -->
+      <section id="community" class="cv-section">
+        <h2 class="mb-4">Arts &amp; Cultural Engagement</h2>
+
+        <dl class="cv-list">
+          <dt>2026–Present</dt>
+          <dd>
+            <strong>Committee Member</strong>
+            <br />
+            articule
+          </dd>
+
+          <dt>2023–Present</dt>
+          <dd>
+            <strong>Board Member</strong>
+            <br />
+            Céline Bureau
+          </dd>
+
+          <dt>2022–Present</dt>
+          <dd>
+            <strong>Board Member</strong>
+            <br />
+            CKUT Radio
+          </dd>
+
+          <dt>2013–2017</dt>
+          <dd>
+            <strong>Radio Host, Venus</strong>
+            <br />
+            CKUT Radio
+          </dd>
+        </dl>
+      </section>
+
+      <!-- SELECTED EXHIBITIONS -->
+      <section id="exhibitions" class="cv-section">
+        <h2 class="mb-4">Selected Exhibitions</h2>
+
+        <dl class="cv-list">
+          <dt>Year</dt>
+          <dd>
+            <strong>Exhibition title</strong>
+            <br />
+            Gallery or institution, location
+          </dd>
+        </dl>
+      </section>
+
+      <!-- PUBLICATIONS AND PRESENTATIONS -->
+      <section id="publications" class="cv-section">
+        <h2 class="mb-4">Publications &amp; Presentations</h2>
+
+        <dl class="cv-list">
+          <dt>Year</dt>
+          <dd>
+            <strong>Publication or presentation title</strong>
+            <br />
+            Publication, conference or institution
+          </dd>
+        </dl>
+      </section>
+    </main>
 
     <!-- Footer -->
-<!-- Footer -->
-<footer>
-    <div class="container py-4">
+    <footer>
+      <div class="container py-4">
         <nav aria-label="Footer navigation">
-            <ul class="nav justify-content-end footer-nav">
-                <li class="nav-item">
-                   <a class="nav-link active" href="cv.html" aria-current="page">CV</a>
-                </li>
+          <ul class="nav justify-content-end footer-nav">
+            <li class="nav-item">
+              <a class="nav-link active" href="cv.html" aria-current="page"
+                >CV</a
+              >
+            </li>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="contact.html">Contact</a>
-                </li>
-            </ul>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
         </nav>
-    </div>
-</footer>
+      </div>
+    </footer>
 
     <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-</body>
-
+  </body>
 </html>

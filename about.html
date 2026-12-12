@@ -1,93 +1,150 @@
-
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-   <title>Pascha Marrow | About</title>
+    <title>Pascha Marrow | About</title>
 
     <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
 
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="assets/css/mystyle.css">
-</head>
+    <link rel="stylesheet" href="assets/css/mystyle.css" />
+  </head>
 
-<body>
-
+  <body>
     <!-- Header and navigation -->
- 
-<header>
-    <nav class="navbar navbar-expand-md" aria-label="Main navigation">
+
+    <header>
+      <nav class="navbar navbar-expand-md" aria-label="Main navigation">
         <div class="container">
+          <!-- Website name and homepage link -->
+          <a class="navbar-brand" href="index.html"> Pascha Marrow </a>
 
-            <!-- Website name and homepage link -->
-            <a class="navbar-brand" href="index.html">
-                Pascha Marrow
-            </a>
+          <!-- Mobile navigation button -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavigation"
+            aria-controls="mainNavigation"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
 
-            <!-- Mobile navigation button -->
-            <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#mainNavigation"
-                aria-controls="mainNavigation"
-                aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+          <!-- Navigation links -->
+          <div class="collapse navbar-collapse" id="mainNavigation">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link active" href="about.html" aria-current="page"
+                  >About</a
+                >
+              </li>
 
-            <!-- Navigation links -->
-            <div class="collapse navbar-collapse" id="mainNavigation">
-                <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="research.html">Research</a>
+              </li>
 
-                   <li class="nav-item">
-    <a class="nav-link active" href="about.html" aria-current="page">About</a>
-</li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="research.html">Research</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="portfolio.html">Portfolio</a>
-                    </li>
-
-                </ul>
-            </div>
-
+              <li class="nav-item">
+                <a class="nav-link" href="portfolio.html">Portfolio</a>
+              </li>
+            </ul>
+          </div>
         </div>
-    </nav>
-</header>
-
+      </nav>
+    </header>
 
     <!-- Main page content -->
-<main class="container py-5">
-    <h1>About</h1>
-</main>
+
+    <!--
+Bootstrap resources:
+Grid system: https://getbootstrap.com/docs/5.3/layout/grid/
+Flex utilities: https://getbootstrap.com/docs/5.3/utilities/flex/
+-->
+
+    <main class="container py-5">
+      <h1 class="mb-4">About</h1>
+
+      <div class="row g-5">
+        <!-- Biography column -->
+        <div class="col-md-6">
+          <p>
+            Pascha Marrow Macpherson is a Montreal-based art worker, researcher,
+            educator, and artist working across photography, painting, writing,
+            and information studies.
+          </p>
+
+          <p>
+            Their visual practice moves between documentary and portrait
+            photography, abstract painting, drawing, and writing, with an
+            interest in memory, relationships, identity, home, and the tension
+            between solitude and belonging. Across these forms, she explores how
+            images, symbols, and objects can carry knowledge and function as
+            information, as well as the personal and collective ways we make
+            meaning through them.
+          </p>
+
+          <p>
+            Pascha has taught photography and interdisciplinary studio practice
+            at the university level, developing courses centred on
+            experimentation, critical thinking, transformative and
+            non-institutional art practices, and contemporary feminist,
+            postcolonial, and anti-oppressive approaches to learning and
+            aesthetics. Their broader research interests include visual culture,
+            archives, children’s picturebooks, information systems, knowledge
+            organization, art labour, and the changing relationship between
+            people and technology.
+          </p>
+
+          <p>
+            Alongside her artistic and community-based work, Pascha has worked
+            in research, communications, learning design, and organizational
+            transformation across higher education and consulting environments.
+          </p>
+
+          <!-- Additional navigation -->
+          <div class="d-flex flex-wrap gap-4 mt-5">
+            <a href="cv.html">Curriculum Vitae</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+
+        <!-- About page photograph column -->
+        <div class="col-md-6">
+          <img
+            src="assets/img/about-aboutocean.jpg"
+            class="img-fluid w-100"
+            alt="ocean waves crashing during daylight on sand"
+          />
+        </div>
+      </div>
+    </main>
 
     <!-- Footer -->
-<!-- Footer -->
-<footer>
-    <div class="container py-4">
+    <!-- Footer -->
+    <footer>
+      <div class="container py-4">
         <nav aria-label="Footer navigation">
-           <ul class="nav justify-content-end footer-nav">
-                <li class="nav-item">
-                    <a class="nav-link" href="cv.html">CV</a>
-                </li>
+          <ul class="nav justify-content-end footer-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="cv.html">CV</a>
+            </li>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="contact.html">Contact</a>
-                </li>
-            </ul>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
         </nav>
-    </div>
-</footer>
+      </div>
+    </footer>
 
     <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-</body>
-
+  </body>
 </html>

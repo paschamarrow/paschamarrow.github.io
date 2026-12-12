@@ -13,8 +13,16 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
+/* MAIN PAGE LAYOUT - sticky footer layout - Bootstrap 5.3 — Flex utilities*/
+
+main {
+    flex: 1;
+}
 
 /* HEADINGS */
 
@@ -154,4 +162,205 @@ footer {
     color: #242424;
     border-bottom-color: #ff69b4;
     font-weight: 600;
+}
+/* HOMEPAGE VISUAL NAVIGATION */
+
+.home-card {
+    background-color: transparent;
+    color: #242424;
+    text-decoration: none;
+    height: 100%;
+}
+
+.home-card:hover {
+    color: #242424;
+}
+
+.home-card img {
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.home-card .card-title {
+    font-size: 1.25rem;
+    font-weight: 400;
+    margin-bottom: 0;
+}
+/* RESEARCH PAGE ACCORDION */
+
+.research-accordion {
+    --bs-accordion-bg: transparent;
+    --bs-accordion-color: #242424;
+    --bs-accordion-border-color: #d8d5ce;
+    --bs-accordion-border-radius: 0;
+    --bs-accordion-inner-border-radius: 0;
+    --bs-accordion-btn-color: #242424;
+    --bs-accordion-btn-bg: transparent;
+    --bs-accordion-active-color: #242424;
+    --bs-accordion-active-bg: transparent;
+    --bs-accordion-btn-focus-box-shadow: none;
+}
+
+.research-accordion .accordion-button {
+    font-size: 1.125rem;
+    font-weight: 400;
+    border-bottom: 2px solid transparent;
+}
+
+.research-accordion .accordion-button:hover {
+    border-bottom-color: #ff69b4;
+}
+
+.research-accordion .accordion-button:focus-visible {
+    outline: 2px solid #242424;
+    outline-offset: -3px;
+}
+
+.research-accordion .accordion-body {
+    line-height: 1.6;
+}
+
+/* PORTFOLIO PAGE */
+
+.portfolio-section {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    border-top: 1px solid #d8d5ce;
+    scroll-margin-top: 2rem;
+}
+
+/* Artwork images and captions */
+
+.portfolio-section .figure {
+    width: 100%;
+}
+
+.portfolio-section .figure-img {
+    width: 100%;
+    height: auto;
+}
+
+.portfolio-section .figure-caption {
+    color: #666666;
+    font-size: 1rem;
+}
+
+/* Writing entries */
+
+.writing-entry {
+    max-width: 70ch;
+}
+
+.writing-meta {
+    color: #666666;
+}
+
+/* CURRICULUM VITAE PAGE */
+
+.cv-section {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    border-top: 1px solid #d8d5ce;
+    scroll-margin-top: 2rem;
+}
+
+/* Chronological CV layout */
+
+.cv-list {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    column-gap: 2rem;
+    row-gap: 1.5rem;
+}
+
+.cv-list dt {
+    color: #666666;
+    font-weight: 400;
+}
+
+.cv-list dd {
+    margin-bottom: 0;
+}
+
+.cv-list strong {
+    font-weight: 500;
+}
+
+/* Responsive CV layout */
+
+@media (max-width: 600px) {
+
+    .cv-list {
+        grid-template-columns: 1fr;
+        row-gap: 0.5rem;
+    }
+
+    .cv-list dd {
+        margin-bottom: 1.5rem;
+    }
+
+}
+/* CONTACT PAGE */
+
+.contact-links li {
+    margin-bottom: 0.75rem;
+}
+
+/* Contact form fields */
+
+.contact-form .form-control {
+    background-color: transparent;
+    color: #242424;
+    border: 1px solid #a09e98;
+    border-radius: 0;
+    padding: 0.75rem;
+    font-size: 1rem;
+}
+
+/* Form field hover and focus states */
+
+.contact-form .form-control:hover {
+    border-color: #ff69b4;
+}
+
+.contact-form .form-control:focus {
+    border-color: #242424;
+    box-shadow: none;
+    outline: 2px solid #242424;
+    outline-offset: 2px;
+}
+
+/* Form labels */
+
+.contact-form .form-label {
+    font-weight: 400;
+}
+
+/* Contact button */
+
+.contact-button {
+    background-color: transparent;
+    color: #242424;
+    border: 1px solid #242424;
+    border-radius: 0;
+    padding: 0.75rem 1.5rem;
+}
+
+.contact-button:hover {
+    background-color: transparent;
+    color: #242424;
+    border-color: #ff69b4;
+}
+
+.contact-button:focus-visible {
+    outline: 2px solid #242424;
+    outline-offset: 4px;
+}
+
+/* form note */
+
+.form-note {
+    color: #666666;
+    font-size: 1rem;
 }

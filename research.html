@@ -61,9 +61,118 @@
     </header>
 
     <!-- Main page content -->
-    <main class="container py-5">
-        <h1>Research</h1>
-    </main>
+
+<!-- Main page content -->
+
+<!--
+Bootstrap resources:
+Accordion: https://getbootstrap.com/docs/5.3/components/accordion/
+Grid system: https://getbootstrap.com/docs/5.3/layout/grid/
+-->
+
+<main class="container py-5">
+
+    <h1 class="mb-4">Research</h1>
+
+    <!-- Research introduction -->
+    <p class="mb-5">
+       placeholder text for research introduction
+    </p>
+
+    <!-- Research accordion -->
+    <div class="accordion research-accordion" id="researchAccordion">
+
+        <!-- Current research interests -->
+        <div class="accordion-item">
+
+            <h2 class="accordion-header">
+                <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#currentResearch"
+                    aria-expanded="true"
+                    aria-controls="currentResearch">
+                    Current research interests
+                </button>
+            </h2>
+
+            <div
+                id="currentResearch"
+                class="accordion-collapse collapse show"
+                data-bs-parent="#researchAccordion">
+
+                <div class="accordion-body">
+                    <p>
+                        placeholder text for current research interests
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Previous academic research -->
+        <div class="accordion-item">
+
+            <h2 class="accordion-header">
+                <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#academicResearch"
+                    aria-expanded="false"
+                    aria-controls="academicResearch">
+                    Previous academic research
+                </button>
+            </h2>
+
+            <div
+                id="academicResearch"
+                class="accordion-collapse collapse"
+                data-bs-parent="#researchAccordion">
+
+                <div class="accordion-body">
+                    <p>
+                        placeholder text for previous academic research
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Independent artistic research -->
+        <div class="accordion-item">
+
+            <h2 class="accordion-header">
+                <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#artisticResearch"
+                    aria-expanded="false"
+                    aria-controls="artisticResearch">
+                    Independent artistic research
+                </button>
+            </h2>
+
+            <div
+                id="artisticResearch"
+                class="accordion-collapse collapse"
+                data-bs-parent="#researchAccordion">
+
+                <div class="accordion-body">
+                    <p>
+                        placeholder text for independent artistic research
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</main>
+
 
     <!-- Footer -->
 <!-- Footer -->
