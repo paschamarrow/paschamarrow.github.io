@@ -5,7 +5,10 @@
    ================================== */
 
 
-/* GENERAL PAGE STYLING */
+/* GENERAL PAGE STYLING 
+   Establish a shared colour palette, typography and line
+   spacing across all pages. Flexbox supports a consistent
+   vertical layout for the header, main content and footer. */
 
 body {
     background-color: #f8f7f4;
@@ -18,7 +21,9 @@ body {
     flex-direction: column;
 }
 
-/* MAIN PAGE LAYOUT - sticky footer layout - Bootstrap 5.3 — Flex utilities*/
+/* MAIN PAGE LAYOUT - sticky footer layout -  Allows the main content to fill available vertical space,
+   keeping the footer at the bottom of short pages.
+   Uses native CSS Flexbox. Bootstrap 5.3 — Flex utilities */
 
 main {
     flex: 1;
@@ -74,7 +79,9 @@ img {
 }
 
 
-/* INTERACTIVE CARD BORDERS */
+/* INTERACTIVE CARD BORDERS /* BOOTSTRAP CARD CUSTOMIZATION
+   Replace rounded card borders with a minimal square design.
+   Apply the accent colour during pointer or focus interaction. */
 
 .card {
     border: 1px solid #d8d5ce;
@@ -83,7 +90,7 @@ img {
 
 .card:hover,
 .card:focus-within {
-    border-color: #ff69b4;
+    border-color: #A80054;
 }
 
 
@@ -114,7 +121,7 @@ header {
 .navbar-nav .nav-link:hover,
 .navbar-nav .nav-link:focus-visible {
     color: #242424;
-    border-bottom-color: #ff69b4;
+    border-bottom-color: #A80054;
 }
 
 
@@ -126,7 +133,7 @@ header {
 }
 
 .navbar-toggler:hover {
-    border-color: #ff69b4;
+    border-color: #A80054;
 }
 
 
@@ -134,10 +141,11 @@ header {
 
 .navbar-nav .nav-link.active {
     color: #242424;
-    border-bottom-color: #ff69b4;
+    border-bottom-color: #A80054;
     font-weight: 600;
 }
-/* FOOTER AND FOOTER NAVIGATION */
+/* FOOTER AND FOOTER NAVIGATION /* Flexbox allows the main content to expand,
+   keeping the footer at the bottom on short pages. */
 
 footer {
     border-top: 1px solid #d8d5ce;
@@ -154,13 +162,13 @@ footer {
 .footer-nav .nav-link:hover,
 .footer-nav .nav-link:focus-visible {
     color: #242424;
-    border-bottom-color: #ff69b4;
+    border-bottom-color: #A80054;
 }
 /* FOOTER CURRENT PAGE INDICATOR */
 
 .footer-nav .nav-link.active {
     color: #242424;
-    border-bottom-color: #ff69b4;
+    border-bottom-color: #A80054;
     font-weight: 600;
 }
 /* HOMEPAGE VISUAL NAVIGATION */
@@ -209,7 +217,7 @@ footer {
 }
 
 .research-accordion .accordion-button:hover {
-    border-bottom-color: #ff69b4;
+    border-bottom-color: #A80054;
 }
 
 .research-accordion .accordion-button:focus-visible {
@@ -321,7 +329,7 @@ footer {
 /* Form field hover and focus states */
 
 .contact-form .form-control:hover {
-    border-color: #ff69b4;
+    border-color: #A80054;
 }
 
 .contact-form .form-control:focus {
@@ -350,7 +358,7 @@ footer {
 .contact-button:hover {
     background-color: transparent;
     color: #242424;
-    border-color: #ff69b4;
+    border-color: #A80054;
 }
 
 .contact-button:focus-visible {
@@ -358,7 +366,7 @@ footer {
     outline-offset: 4px;
 }
 
-/* form note */
+/* form for contact page */
 
 .form-note {
     color: #666666;
